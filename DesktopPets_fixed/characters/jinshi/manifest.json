@@ -1,0 +1,567 @@
+{
+ "name": "Jinshi",
+ "frames": {
+  "idle": {
+   "file": "frames/idle.png",
+   "anchor": [
+    38,
+    96
+   ],
+   "size": [
+    76,
+    96
+   ]
+  },
+  "walk": {
+   "file": "frames/walk.png",
+   "anchor": [
+    39,
+    97
+   ],
+   "size": [
+    78,
+    97
+   ]
+  },
+  "run": {
+   "file": "frames/run.png",
+   "anchor": [
+    46,
+    94
+   ],
+   "size": [
+    91,
+    94
+   ]
+  },
+  "wave": {
+   "file": "frames/wave.png",
+   "anchor": [
+    37,
+    96
+   ],
+   "size": [
+    85,
+    96
+   ]
+  },
+  "swish": {
+   "file": "frames/swish.png",
+   "anchor": [
+    42,
+    92
+   ],
+   "size": [
+    85,
+    92
+   ]
+  },
+  "sit": {
+   "file": "frames/sit.png",
+   "anchor": [
+    39,
+    86
+   ],
+   "size": [
+    77,
+    86
+   ]
+  },
+  "sleep": {
+   "file": "frames/sleep.png",
+   "anchor": [
+    50,
+    76
+   ],
+   "size": [
+    99,
+    76
+   ]
+  },
+  "cry": {
+   "file": "frames/cry.png",
+   "anchor": [
+    40,
+    88
+   ],
+   "size": [
+    82,
+    88
+   ]
+  },
+  "angry": {
+   "file": "frames/angry.png",
+   "anchor": [
+    55,
+    94
+   ],
+   "size": [
+    100,
+    94
+   ]
+  },
+  "excited": {
+   "file": "frames/excited.png",
+   "anchor": [
+    46,
+    97
+   ],
+   "size": [
+    91,
+    97
+   ]
+  },
+  "surprised": {
+   "file": "frames/surprised.png",
+   "anchor": [
+    42,
+    95
+   ],
+   "size": [
+    83,
+    95
+   ]
+  },
+  "confused": {
+   "file": "frames/confused.png",
+   "anchor": [
+    34,
+    95
+   ],
+   "size": [
+    73,
+    95
+   ]
+  },
+  "sulk": {
+   "file": "frames/sulk.png",
+   "anchor": [
+    46,
+    88
+   ],
+   "size": [
+    92,
+    88
+   ]
+  },
+  "hang": {
+   "file": "frames/hang.png",
+   "anchor": [
+    36,
+    100
+   ],
+   "size": [
+    72,
+    100
+   ]
+  },
+  "fall": {
+   "file": "frames/fall.png",
+   "anchor": [
+    46,
+    99
+   ],
+   "size": [
+    91,
+    99
+   ]
+  },
+  "sleepy": {
+   "file": "frames/sleepy.png",
+   "anchor": [
+    47,
+    90
+   ],
+   "size": [
+    88,
+    90
+   ]
+  },
+  "back": {
+   "file": "frames/back.png",
+   "anchor": [
+    31,
+    90
+   ],
+   "size": [
+    62,
+    90
+   ]
+  },
+  "affection": {
+   "file": "frames/affection.png",
+   "anchor": [
+    43,
+    93
+   ],
+   "size": [
+    95,
+    93
+   ]
+  },
+  "peek": {
+   "file": "frames/peek.png",
+   "anchor": [
+    46,
+    60
+   ],
+   "size": [
+    93,
+    60
+   ]
+  },
+  "climb": {
+   "file": "frames/climb.png",
+   "anchor": [
+    35,
+    88
+   ],
+   "size": [
+    71,
+    88
+   ]
+  }
+ },
+ "animations": {
+  "idle": {
+   "loop": true,
+   "mirror": false,
+   "steps": [
+    [
+     "idle",
+     1000,
+     0
+    ],
+    [
+     "swish",
+     350,
+     0
+    ],
+    [
+     "idle",
+     1000,
+     0
+    ],
+    [
+     "swish",
+     350,
+     0
+    ]
+   ]
+  },
+  "walk": {
+   "loop": true,
+   "mirror": false,
+   "steps": [
+    [
+     "walk",
+     170,
+     0
+    ],
+    [
+     "idle",
+     170,
+     -2
+    ]
+   ]
+  },
+  "run": {
+   "loop": true,
+   "mirror": false,
+   "steps": [
+    [
+     "run",
+     110,
+     0
+    ],
+    [
+     "walk",
+     110,
+     -4
+    ]
+   ]
+  },
+  "turn": {
+   "loop": false,
+   "mirror": false,
+   "steps": [
+    [
+     "idle",
+     120,
+     0
+    ],
+    [
+     "back",
+     260,
+     0
+    ],
+    [
+     "idle",
+     120,
+     0
+    ]
+   ]
+  },
+  "sit": {
+   "loop": true,
+   "mirror": false,
+   "steps": [
+    [
+     "sit",
+     1000,
+     0
+    ]
+   ]
+  },
+  "sleep": {
+   "loop": true,
+   "mirror": false,
+   "steps": [
+    [
+     "sleep",
+     900,
+     0
+    ],
+    [
+     "sleep",
+     900,
+     1
+    ]
+   ]
+  },
+  "wake_up": {
+   "loop": false,
+   "mirror": false,
+   "steps": [
+    [
+     "sleep",
+     400,
+     0
+    ],
+    [
+     "sleepy",
+     500,
+     0
+    ],
+    [
+     "sit",
+     300,
+     0
+    ],
+    [
+     "idle",
+     300,
+     0
+    ]
+   ]
+  },
+  "happy": {
+   "loop": true,
+   "mirror": false,
+   "steps": [
+    [
+     "excited",
+     300,
+     0
+    ],
+    [
+     "wave",
+     300,
+     0
+    ]
+   ]
+  },
+  "wave": {
+   "loop": true,
+   "mirror": false,
+   "steps": [
+    [
+     "wave",
+     350,
+     0
+    ],
+    [
+     "idle",
+     250,
+     0
+    ]
+   ]
+  },
+  "angry": {
+   "loop": true,
+   "mirror": false,
+   "steps": [
+    [
+     "angry",
+     350,
+     0
+    ],
+    [
+     "angry",
+     350,
+     -2
+    ]
+   ]
+  },
+  "sad_cry": {
+   "loop": true,
+   "mirror": false,
+   "steps": [
+    [
+     "cry",
+     500,
+     0
+    ]
+   ]
+  },
+  "surprised": {
+   "loop": true,
+   "mirror": false,
+   "steps": [
+    [
+     "surprised",
+     400,
+     0
+    ],
+    [
+     "surprised",
+     400,
+     -3
+    ]
+   ]
+  },
+  "excited": {
+   "loop": true,
+   "mirror": false,
+   "steps": [
+    [
+     "excited",
+     250,
+     0
+    ],
+    [
+     "excited",
+     250,
+     -4
+    ]
+   ]
+  },
+  "confused": {
+   "loop": true,
+   "mirror": false,
+   "steps": [
+    [
+     "confused",
+     800,
+     0
+    ]
+   ]
+  },
+  "curious": {
+   "loop": true,
+   "mirror": false,
+   "steps": [
+    [
+     "sulk",
+     700,
+     0
+    ],
+    [
+     "confused",
+     700,
+     0
+    ]
+   ]
+  },
+  "sleepy": {
+   "loop": true,
+   "mirror": false,
+   "steps": [
+    [
+     "sleepy",
+     900,
+     0
+    ],
+    [
+     "sit",
+     900,
+     0
+    ]
+   ]
+  },
+  "affection": {
+   "loop": true,
+   "mirror": false,
+   "steps": [
+    [
+     "affection",
+     600,
+     0
+    ],
+    [
+     "affection",
+     600,
+     -2
+    ]
+   ]
+  },
+  "hang": {
+   "loop": true,
+   "mirror": false,
+   "steps": [
+    [
+     "hang",
+     500,
+     0
+    ],
+    [
+     "hang",
+     500,
+     2
+    ]
+   ]
+  },
+  "fall": {
+   "loop": true,
+   "mirror": false,
+   "steps": [
+    [
+     "fall",
+     300,
+     0
+    ]
+   ]
+  },
+  "peek": {
+   "loop": true,
+   "mirror": false,
+   "steps": [
+    [
+     "peek",
+     800,
+     0
+    ]
+   ]
+  },
+  "climb_pose": {
+   "loop": true,
+   "mirror": false,
+   "steps": [
+    [
+     "climb",
+     400,
+     0
+    ],
+    [
+     "climb",
+     400,
+     -2
+    ]
+   ]
+  }
+ },
+ "movement": {
+  "walk_speed": 75,
+  "run_speed": 190
+ }
+}

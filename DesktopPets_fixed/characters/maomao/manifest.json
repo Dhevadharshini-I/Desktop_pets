@@ -1,0 +1,458 @@
+{
+ "name": "MaoMao",
+ "frames": {
+  "idle": {
+   "file": "frames/idle.png",
+   "anchor": [
+    41,
+    96
+   ],
+   "size": [
+    83,
+    96
+   ]
+  },
+  "idle2": {
+   "file": "frames/idle2.png",
+   "anchor": [
+    36,
+    85
+   ],
+   "size": [
+    73,
+    85
+   ]
+  },
+  "angry": {
+   "file": "frames/angry.png",
+   "anchor": [
+    41,
+    84
+   ],
+   "size": [
+    83,
+    84
+   ]
+  },
+  "angry2": {
+   "file": "frames/angry2.png",
+   "anchor": [
+    43,
+    94
+   ],
+   "size": [
+    86,
+    94
+   ]
+  },
+  "yell": {
+   "file": "frames/yell.png",
+   "anchor": [
+    40,
+    96
+   ],
+   "size": [
+    80,
+    96
+   ]
+  },
+  "cry": {
+   "file": "frames/cry.png",
+   "anchor": [
+    34,
+    75
+   ],
+   "size": [
+    67,
+    75
+   ]
+  },
+  "surprised": {
+   "file": "frames/surprised.png",
+   "anchor": [
+    38,
+    79
+   ],
+   "size": [
+    76,
+    79
+   ]
+  },
+  "excited": {
+   "file": "frames/excited.png",
+   "anchor": [
+    42,
+    61
+   ],
+   "size": [
+    85,
+    61
+   ]
+  },
+  "affection": {
+   "file": "frames/affection.png",
+   "anchor": [
+    37,
+    79
+   ],
+   "size": [
+    78,
+    79
+   ]
+  },
+  "closed": {
+   "file": "frames/closed.png",
+   "anchor": [
+    32,
+    75
+   ],
+   "size": [
+    64,
+    75
+   ]
+  },
+  "sleep": {
+   "file": "frames/sleep.png",
+   "anchor": [
+    35,
+    62
+   ],
+   "size": [
+    70,
+    62
+   ]
+  },
+  "sleep2": {
+   "file": "frames/sleep2.png",
+   "anchor": [
+    37,
+    83
+   ],
+   "size": [
+    74,
+    83
+   ]
+  },
+  "rest": {
+   "file": "frames/rest.png",
+   "anchor": [
+    34,
+    71
+   ],
+   "size": [
+    68,
+    71
+   ]
+  },
+  "climb": {
+   "file": "frames/climb.png",
+   "anchor": [
+    31,
+    77
+   ],
+   "size": [
+    62,
+    77
+   ]
+  },
+  "peek": {
+   "file": "frames/peek.png",
+   "anchor": [
+    39,
+    40
+   ],
+   "size": [
+    79,
+    40
+   ]
+  }
+ },
+ "animations": {
+  "idle": {
+   "loop": true,
+   "mirror": false,
+   "steps": [
+    [
+     "idle",
+     1000,
+     0
+    ],
+    [
+     "idle2",
+     900,
+     0
+    ],
+    [
+     "idle",
+     1000,
+     0
+    ],
+    [
+     "closed",
+     150,
+     0
+    ]
+   ]
+  },
+  "walk": {
+   "loop": true,
+   "mirror": false,
+   "steps": [
+    [
+     "idle",
+     170,
+     0
+    ],
+    [
+     "idle2",
+     170,
+     -2
+    ]
+   ]
+  },
+  "run": {
+   "loop": true,
+   "mirror": false,
+   "steps": [
+    [
+     "idle2",
+     110,
+     -4
+    ],
+    [
+     "idle",
+     110,
+     0
+    ]
+   ]
+  },
+  "turn": {
+   "loop": false,
+   "mirror": false,
+   "steps": [
+    [
+     "idle",
+     120,
+     0
+    ],
+    [
+     "closed",
+     220,
+     0
+    ],
+    [
+     "idle2",
+     120,
+     0
+    ]
+   ]
+  },
+  "sit": {
+   "loop": true,
+   "mirror": false,
+   "steps": [
+    [
+     "rest",
+     1000,
+     0
+    ]
+   ]
+  },
+  "sleep": {
+   "loop": true,
+   "mirror": false,
+   "steps": [
+    [
+     "sleep",
+     800,
+     0
+    ],
+    [
+     "sleep2",
+     800,
+     0
+    ]
+   ]
+  },
+  "wake_up": {
+   "loop": false,
+   "mirror": false,
+   "steps": [
+    [
+     "sleep",
+     400,
+     0
+    ],
+    [
+     "rest",
+     500,
+     0
+    ],
+    [
+     "closed",
+     300,
+     0
+    ],
+    [
+     "idle",
+     300,
+     0
+    ]
+   ]
+  },
+  "angry": {
+   "loop": true,
+   "mirror": false,
+   "steps": [
+    [
+     "angry",
+     300,
+     0
+    ],
+    [
+     "angry2",
+     300,
+     0
+    ]
+   ]
+  },
+  "yell": {
+   "loop": true,
+   "mirror": false,
+   "steps": [
+    [
+     "yell",
+     250,
+     0
+    ],
+    [
+     "angry2",
+     250,
+     -2
+    ]
+   ]
+  },
+  "sad_cry": {
+   "loop": true,
+   "mirror": false,
+   "steps": [
+    [
+     "cry",
+     500,
+     0
+    ]
+   ]
+  },
+  "surprised": {
+   "loop": true,
+   "mirror": false,
+   "steps": [
+    [
+     "surprised",
+     400,
+     0
+    ],
+    [
+     "surprised",
+     400,
+     -3
+    ]
+   ]
+  },
+  "excited": {
+   "loop": true,
+   "mirror": false,
+   "steps": [
+    [
+     "excited",
+     250,
+     0
+    ],
+    [
+     "excited",
+     250,
+     -4
+    ]
+   ]
+  },
+  "shy": {
+   "loop": true,
+   "mirror": false,
+   "steps": [
+    [
+     "affection",
+     700,
+     0
+    ],
+    [
+     "closed",
+     500,
+     0
+    ]
+   ]
+  },
+  "affection": {
+   "loop": true,
+   "mirror": false,
+   "steps": [
+    [
+     "affection",
+     600,
+     0
+    ],
+    [
+     "affection",
+     600,
+     -2
+    ]
+   ]
+  },
+  "sleepy": {
+   "loop": true,
+   "mirror": false,
+   "steps": [
+    [
+     "closed",
+     900,
+     0
+    ],
+    [
+     "rest",
+     900,
+     0
+    ]
+   ]
+  },
+  "peek": {
+   "loop": true,
+   "mirror": false,
+   "steps": [
+    [
+     "peek",
+     800,
+     0
+    ]
+   ]
+  },
+  "climb_pose": {
+   "loop": true,
+   "mirror": false,
+   "steps": [
+    [
+     "climb",
+     400,
+     0
+    ],
+    [
+     "climb",
+     400,
+     -2
+    ]
+   ]
+  }
+ },
+ "movement": {
+  "walk_speed": 55,
+  "run_speed": 150
+ }
+}

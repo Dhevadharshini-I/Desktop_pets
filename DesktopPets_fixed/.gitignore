@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+*.pyc
+pets_log.txt
+settings.json
